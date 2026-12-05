@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Industry Solutions | Kalaimani Engineering Works</title>
+  <meta name="description" content="Sector-specific fire protection architectures for manufacturing, data centers, healthcare, commercial offices, and hospitality kitchens.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span class="utility-bar__badge">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        24/7 Emergency System Dispatch: +1 (800) 555-0194
+      </span>
+      <span class="utility-bar__meta">Columbus, OH Regional Operations | Mon–Fri 07:30–18:00 EST | info@kalaimaniengineering.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-link" href="index.html" aria-label="Kalaimani Engineering Works Home">
+        <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="220" height="48">
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="services.html">Services</a></li>
+          <li><a class="site-nav__link" href="solutions.html" aria-current="page">Solutions</a></li>
+          <li><a class="site-nav__link" href="compliance.html">Compliance</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Occupancy &amp; Hazard Matching</span>
+        <h1>Industry-Specific Fire Protection Architectures</h1>
+        <p>Select an occupancy sector below to inspect risk profiles, recommended suppression strategies, and expandable engineering specifications.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Protected Verticals</h2>
+          <p id="solution-filter-count" aria-live="polite">Showing 5 of 5 items</p>
+        </div>
+
+        <div id="solution-filters" class="filter-bar" role="group" aria-label="Filter industry solutions by sector">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Sectors</button>
+          <button class="filter-btn" type="button" data-filter="industrial" aria-pressed="false">Manufacturing &amp; Logistics</button>
+          <button class="filter-btn" type="button" data-filter="datacenter" aria-pressed="false">Data Centers</button>
+          <button class="filter-btn" type="button" data-filter="healthcare" aria-pressed="false">Healthcare &amp; Labs</button>
+          <button class="filter-btn" type="button" data-filter="commercial" aria-pressed="false">Commercial Offices</button>
+          <button class="filter-btn" type="button" data-filter="hospitality" aria-pressed="false">Hospitality &amp; Kitchens</button>
+        </div>
+
+        <div id="solutions-grid" class="grid-2">
+          <article class="card solution-card" data-sector="industrial">
+            <span class="card__meta">High-Piled Storage &amp; Process Hazards</span>
+            <h3>Manufacturing &amp; Warehousing</h3>
+            <p>Engineered for rack storage heights, flammable liquid rooms, dust-collection ducts, and high-ambient acoustic environments.</p>
+            <ul class="card__list">
+              <li>ESFR (Early Suppression Fast Response) &amp; control-mode sprinkler retrofits</li>
+              <li>Dry-pipe systems for unconditioned loading bays</li>
+              <li>High-output horn/strobe and visual beacon coverage for machinery zones</li>
+            </ul>
+            <button class="spec-toggle" type="button" data-spec-toggle aria-expanded="false" aria-controls="spec-industrial">View Technical Specs</button>
+            <div id="spec-industrial" class="spec-panel" hidden>
+              <strong>Design Basis:</strong> NFPA 13 high-piled commodity analysis, NFPA 30 flammable liquid storage cabinet/room protection, fire pump diesel backup sizing, and Class ABC/D wheeled extinguisher placement along forklift aisles.
+            </div>
+          </article>
+
+          <article class="card solution-card" data-sector="datacenter">
+            <span class="card__meta">Zero-Downtime Critical Infrastructure</span>
+            <h3>Data Centers &amp; Server Rooms</h3>
+            <p>Waterless detection and suppression engineered to arrest thermal runaway or sub-floor electrical smoldering without damaging energized IT hardware.</p>
+            <ul class="card__list">
+              <li>VESDA aspirating laser smoke detection across hot/cold aisles and under-floor plenums</li>
+              <li>Cross-zoned clean-agent gaseous suppression (NFPA 2001) with room integrity fan testing</li>
+              <li>Double-interlock pre-action sprinklers as secondary backup layer</li>
+            </ul>
+            <button class="spec-toggle" type="button" data-spec-toggle aria-expanded="false" aria-controls="spec-datacenter">View Technical Specs</button>
+            <div id="spec-datacenter" class="spec-panel" hidden>
+              <strong>Design Basis:</strong> NFPA 75/76 IT equipment protection, pre-discharge abort and EPO interlock verification, Class C clean-agent handheld extinguishers, and sealed damper hold-time verification (minimum 10-minute agent retention).
+            </div>
+          </article>
+
+          <article class="card solution-card" data-sector="healthcare">
+            <span class="card__meta">Defend-in-Place Life Safety</span>
+            <h3>Healthcare Facilities &amp; Laboratories</h3>
+            <p>Low-disruption testing protocols and compartmentalized smoke-barrier protection for hospitals, clinics, and diagnostic laboratories.</p>
+            <ul class="card__list">
+              <li>Smoke-compartment damper testing and magnetic door-holder release checks</li>
+              <li>Quiet-hours phased device testing and silent chime/strobe modes for patient wards</li>
+              <li>Chemical fume-hood suppression and specialized lab extinguisher zoning</li>
+            </ul>
+            <button class="spec-toggle" type="button" data-spec-toggle aria-expanded="false" aria-controls="spec-healthcare">View Technical Specs</button>
+            <div id="spec-healthcare" class="spec-panel" hidden>
+              <strong>Design Basis:</strong> NFPA 101 Chapter 18/19 healthcare occupancy compliance, NFPA 45 laboratory fire protection, Infection Control Risk Assessment (ICRA) containment during ceiling work, and documented Joint Commission-ready ITM binders.
+            </div>
+          </article>
+
+          <article class="card solution-card" data-sector="commercial">
+            <span class="card__meta">Multi-Tenant &amp; High-Rise Occupancies</span>
+            <h3>Commercial Offices &amp; Corporate Campuses</h3>
+            <p>Scalable tenant fit-out modifications, voice evacuation clarity, and integrated riser/stairwell pressurization oversight.</p>
+            <ul class="card__list">
+              <li>Tenant partition sprinkler head relocation and hydrostatic re-testing</li>
+              <li>High-intelligibility voice evacuation (EVACS) and firefighter telephone jacks</li>
+              <li>Stairwell pressurization, elevator Phase I/II recall, and egress photoluminescent marking</li>
+            </ul>
+            <button class="spec-toggle" type="button" data-spec-toggle aria-expanded="false" aria-controls="spec-commercial">View Technical Specs</button>
+            <div id="spec-commercial" class="spec-panel" hidden>
+              <strong>Design Basis:</strong> NFPA 72 acoustic speech intelligibility (STI) compliance, Class I standpipe pressure-reducing valve testing per NFPA 25, and synchronized tenant warden evacuation drills.
+            </div>
+          </article>
+
+          <article class="card solution-card" data-sector="hospitality">
+            <span class="card__meta">Cooking Hazards &amp; Public Assembly</span>
+            <h3>Hospitality &amp; Commercial Kitchens</h3>
+            <p>Rapid grease-fire suppression and unobstructed public assembly egress for hotels, event halls, and high-volume commercial kitchens.</p>
+            <ul class="card__list">
+              <li>UL 300 wet-chemical hood, duct, and appliance nozzle protection</li>
+              <li>Automatic gas-valve and electrical shunt-trip interlocks on pull-station activation</li>
+              <li>Class K potassium-acetate extinguishers within 30 ft of cooking lines</li>
+            </ul>
+            <button class="spec-toggle" type="button" data-spec-toggle aria-expanded="false" aria-controls="spec-hospitality">View Technical Specs</button>
+            <div id="spec-hospitality" class="spec-panel" hidden>
+              <strong>Design Basis:</strong> NFPA 96 commercial cooking operations, semi-annual fusible link replacement and blow-off cap servicing under NFPA 17A, plus assembly occupancy exit-door panic hardware inspections.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Managing a Multi-Site or Mixed-Occupancy Portfolio?</h2>
+            <p>Tell us your occupancy types and floor area to generate a tailored Pre-Audit Scope Summary for our engineering team.</p>
+          </div>
+          <a class="btn btn--primary" href="contact.html">Open Scope Builder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="190" height="42">
+          <p style="margin-top: 0.85rem; font-size: 0.92rem;">Engineered fire detection, suppression, inspection, testing, and life-safety compliance services for commercial and industrial facilities.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; ITM</a></li>
+            <li><a href="solutions.html">Industry Solutions</a></li>
+            <li><a href="compliance.html">Compliance &amp; Checklist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About &amp; Credentials</a></li>
+            <li><a href="contact.html">Contact &amp; Scope Builder</a></li>
+            <li><a href="compliance.html#faq">Compliance FAQ</a></li>
+            <li><a href="services.html#itm-matrix">ITM Cadence Matrix</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Dispatch &amp; Office</h3>
+          <ul class="footer-links">
+            <li>420 Industrial Parkway, Suite 300</li>
+            <li>Columbus, OH 43215</li>
+            <li>Office: +1 (614) 555-0148</li>
+            <li>24/7 Dispatch: +1 (800) 555-0194</li>
+            <li>Email: info@kalaimaniengineering.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kalaimani Engineering Works. All rights reserved.</span>
+        <span>Static Informational Portal — Localhost Verified</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

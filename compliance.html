@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compliance &amp; Readiness | Kalaimani Engineering Works</title>
+  <meta name="description" content="NFPA and OSHA fire safety standards matrix, common deficiency guide, interactive 10-point facility readiness checklist, and FAQ.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span class="utility-bar__badge">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        24/7 Emergency System Dispatch: +1 (800) 555-0194
+      </span>
+      <span class="utility-bar__meta">Columbus, OH Regional Operations | Mon–Fri 07:30–18:00 EST | info@kalaimaniengineering.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-link" href="index.html" aria-label="Kalaimani Engineering Works Home">
+        <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="220" height="48">
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="services.html">Services</a></li>
+          <li><a class="site-nav__link" href="solutions.html">Solutions</a></li>
+          <li><a class="site-nav__link" href="compliance.html" aria-current="page">Compliance</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Code Governance &amp; Self-Assessment</span>
+        <h1>NFPA &amp; OSHA Fire Safety Compliance Center</h1>
+        <p>Understand the governing life-safety codes for your building, spot common fire-marshal citations early, and score your facility with our 10-point readiness checklist.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Governing Standards Reference Grid</h2>
+          <p>Core codes referenced during municipal fire inspections, OSHA audits, and property-insurance underwriting reviews.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card__meta">NFPA 10</span>
+            <h3>Portable Fire Extinguishers</h3>
+            <p>Defines hazard classification, maximum travel distances (30–75 ft), mounting height, monthly visual checks, and 6/12-year cylinder maintenance.</p>
+          </article>
+          <article class="card">
+            <span class="card__meta">NFPA 13</span>
+            <h3>Sprinkler System Installation</h3>
+            <p>Governs hydraulic density, deflector clearance (18 inches below heads), seismic bracing, and occupancy hazard design criteria.</p>
+          </article>
+          <article class="card">
+            <span class="card__meta">NFPA 25</span>
+            <h3>Water-Based ITM</h3>
+            <p>Establishes ongoing inspection, testing, and impairment management for wet/dry sprinklers, standpipes, hydrants, and fire pumps.</p>
+          </article>
+          <article class="card">
+            <span class="card__meta">NFPA 72</span>
+            <h3>National Fire Alarm &amp; Signaling</h3>
+            <p>Covers detector spacing, secondary battery standby capacity (24-hr + alarm), central-station communication, and annual sensitivity testing.</p>
+          </article>
+          <article class="card">
+            <span class="card__meta">NFPA 101</span>
+            <h3>Life Safety Code</h3>
+            <p>Mandates egress width, exit signage visibility, 90-minute emergency lighting runtime, fire-door latching, and occupant evacuation drills.</p>
+          </article>
+          <article class="card">
+            <span class="card__meta">OSHA 1910 Subpart L</span>
+            <h3>Workplace Fire Protection</h3>
+            <p>Requires written Fire Prevention Plans (1910.39), Emergency Action Plans (1910.38), employee extinguisher training, and unobstructed exits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow eyebrow--light">Self-Audit Tool</span>
+          <h2>Interactive 10-Point Facility Readiness Checklist</h2>
+          <p>Check each verified condition in your building. Calculations run strictly in your browser with no data transmitted externally.</p>
+        </div>
+
+        <div class="checklist-box">
+          <div class="checklist-header">
+            <div>
+              <strong id="checklist-counter" aria-live="polite" style="font-size: 1.1rem; color: var(--slate-900);">0 / 10 checks verified (0%)</strong>
+              <p id="checklist-status" style="margin: 0.25rem 0 0; font-size: 0.92rem; color: var(--slate-600);">Select each completed facility safety check to calculate inspection readiness.</p>
+            </div>
+            <button id="checklist-reset" class="btn btn--outline-dark btn--sm" type="button">Reset Checklist</button>
+          </div>
+
+          <div class="checklist-progress" aria-hidden="true">
+            <div id="checklist-progress-bar" class="checklist-progress__bar"></div>
+          </div>
+
+          <ul id="readiness-checklist" class="checklist-items">
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>1. All exit corridors, stairwell landings, and exterior discharge doors are 100% clear of pallets, carts, or locks.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>2. Minimum 18-inch vertical clearance is maintained beneath all sprinkler deflectors in storage areas.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>3. Fire Alarm Control Panel (FACP) displays normal green status with zero active trouble or supervisory LEDs.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>4. Portable fire extinguishers have intact tamper seals, pressure needles in the green zone, and current monthly initials.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>5. Illuminated exit signs and emergency backup floodlights activate cleanly during a 30-second test.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>6. Main electrical rooms maintain at least 36 inches of unobstructed working clearance in front of switchgear panels.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>7. Fire-rated corridor and stairwell doors self-close and latch positively without wedges or kick-stops.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>8. Sprinkler riser control valves are locked or electronically supervised in the open position with legible signage.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>9. Flammable liquids and aerosols exceeding exempt quantities are stored inside grounded UL-listed safety cabinets.</span></label>
+            </li>
+            <li class="checklist-item">
+              <label><input type="checkbox"> <span>10. Current-year NFPA 25, NFPA 72, and annual evacuation drill logs are organized in an accessible compliance binder.</span></label>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Most Frequent Audit Deficiencies</h2>
+          <p>Addressing these four recurring findings before an inspection prevents formal citations and costly re-inspection fees.</p>
+        </div>
+        <div class="grid-2">
+          <div class="alert">
+            <strong>Blocked Egress &amp; Wedged Fire Doors:</strong> Propping stairwell doors open defeats smoke compartmentalization during an active alarm. Magnetic hold-opens tied to the FACP provide a code-compliant alternative.
+          </div>
+          <div class="alert alert--amber">
+            <strong>High Storage &amp; Painted Sprinkler Heads:</strong> Stacking stock within 18 inches of ceiling deflectors or accidentally coating heads during repainting impairs spray pattern and thermal response.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2>Compliance &amp; Inspection FAQ</h2>
+          <p>Answers to common questions from facility directors, EHS managers, and property owners.</p>
+        </div>
+
+        <div class="accordion-list">
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-1">
+              <span>What is the difference between an annual fire inspection and a 5-year internal sprinkler check?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="accordion-panel" hidden>
+              <p>Annual NFPA 25 inspections verify valves, alarms, gauges, and drain flow performance externally. Every five years, NFPA 25 mandates opening the riser and representative branch lines to inspect internally for microbiologically influenced corrosion (MIC), tuberculation, or debris obstruction, plus testing or replacing pressure gauges.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-2">
+              <span>What must happen if a sprinkler riser or fire alarm is taken offline for repairs?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-2" class="accordion-panel" hidden>
+              <p>Under NFPA 25 and local fire codes, any planned or emergency impairment exceeding 4 hours in a 24-hour period requires formal impairment tagging, notification of the central monitoring station, property insurer, and local fire department, plus an assigned fire watch until full restoration is verified.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-3">
+              <span>How often do portable fire extinguishers need hydrostatic pressure testing?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-3" class="accordion-panel" hidden>
+              <p>Per NFPA 10, CO2 and wet-chemical (Class K) cylinders require hydrostatic testing every 5 years, whereas stored-pressure dry-chemical (ABC) shells require a 6-year internal teardown maintenance and a 12-year hydrostatic pressure test.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-4">
+              <span>Can Aegis inspect systems originally installed by another contractor?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-4" class="accordion-panel" hidden>
+              <p>Yes. Our technicians service non-proprietary and major commercial addressable fire alarm platforms, hydraulic sprinkler risers, and clean-agent panels regardless of the original installing contractor, providing standardized documentation for your AHJ.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="190" height="42">
+          <p style="margin-top: 0.85rem; font-size: 0.92rem;">Engineered fire detection, suppression, inspection, testing, and life-safety compliance services for commercial and industrial facilities.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; ITM</a></li>
+            <li><a href="solutions.html">Industry Solutions</a></li>
+            <li><a href="compliance.html">Compliance &amp; Checklist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About &amp; Credentials</a></li>
+            <li><a href="contact.html">Contact &amp; Scope Builder</a></li>
+            <li><a href="compliance.html#faq">Compliance FAQ</a></li>
+            <li><a href="services.html#itm-matrix">ITM Cadence Matrix</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Dispatch &amp; Office</h3>
+          <ul class="footer-links">
+            <li>420 Industrial Parkway, Suite 300</li>
+            <li>Columbus, OH 43215</li>
+            <li>Office: +1 (614) 555-0148</li>
+            <li>24/7 Dispatch: +1 (800) 555-0194</li>
+            <li>Email: info@kalaimaniengineering.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kalaimani Engineering Works. All rights reserved.</span>
+        <span>Static Informational Portal — Localhost Verified</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

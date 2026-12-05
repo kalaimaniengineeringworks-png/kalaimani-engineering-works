@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Aegis Fire and Life Safety Icon">
+  <rect width="64" height="64" rx="14" fill="#0F172A"/>
+  <path d="M32 8L52 16V31C52 44.2 43.4 54.4 32 58C20.6 54.4 12 44.2 12 31V16L32 8Z" fill="#1E293B" stroke="#B91C1C" stroke-width="3"/>
+  <path d="M32 18C35.8 23.4 40 27.6 40 34C40 39.2 36.4 43.2 32 43.2C27.6 43.2 24 39.2 24 34C24 30.8 25.4 28 27.6 25.4C27.9 28.1 29.4 29.6 30.7 30.3C30.3 26.2 30.8 21.8 32 18Z" fill="#B91C1C"/>
+  <path d="M32 28.5C34.2 31.2 35.6 33.4 35.6 36.2C35.6 38.6 34 40.4 32 40.4C30 40.4 28.4 38.6 28.4 36.2C28.4 33.4 29.8 31.2 32 28.5Z" fill="#F59E0B"/>
+</svg>

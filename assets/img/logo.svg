@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48" role="img" aria-label="Kalaimani Engineering Works Logo">
+  <g transform="translate(2,4)">
+    <path d="M20 2L36 8.5V20.5C36 30.4 29.1 38.1 20 41C10.9 38.1 4 30.4 4 20.5V8.5L20 2Z" fill="#0F172A" stroke="#B91C1C" stroke-width="2.5"/>
+    <path d="M20 10C23.2 14.3 26.4 17.6 26.4 22.6C26.4 26.7 23.5 29.8 20 29.8C16.5 29.8 13.6 26.7 13.6 22.6C13.6 20 14.8 17.8 16.5 15.8C16.8 17.9 18 19.2 19 19.7C18.7 16.5 19 13 20 10Z" fill="#B91C1C"/>
+    <path d="M20 18.2C21.8 20.4 22.9 22.1 22.9 24.3C22.9 26.2 21.6 27.6 20 27.6C18.4 27.6 17.1 26.2 17.1 24.3C17.1 22.1 18.2 20.4 20 18.2Z" fill="#F59E0B"/>
+  </g>
+  <text x="48" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.06em" fill="#F8FAFC">KALAIMANI</text>
+  <text x="48" y="37" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#CBD5E1">ENGINEERING WORKS</text>
+</svg>

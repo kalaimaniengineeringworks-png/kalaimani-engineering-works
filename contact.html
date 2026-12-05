@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Site Survey Scope Builder | Kalaimani Engineering Works</title>
+  <meta name="description" content="24/7 emergency fire protection dispatch, Columbus regional office hours, site-survey preparation checklist, and client-side scope summary builder.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span class="utility-bar__badge">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        24/7 Emergency System Dispatch: +1 (800) 555-0194
+      </span>
+      <span class="utility-bar__meta">Columbus, OH Regional Operations | Mon–Fri 07:30–18:00 EST | info@kalaimaniengineering.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-link" href="index.html" aria-label="Kalaimani Engineering Works Home">
+        <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="220" height="48">
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="services.html">Services</a></li>
+          <li><a class="site-nav__link" href="solutions.html">Solutions</a></li>
+          <li><a class="site-nav__link" href="compliance.html">Compliance</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Dispatch &amp; Engineering Desk</span>
+        <h1>Contact Operations &amp; Build Your Site Survey Scope</h1>
+        <p>Reach our 24/7 emergency system impairment line or generate a formatted Pre-Audit Scope Summary locally in your browser before your walk-through.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="alert">
+            <strong style="display: block; font-size: 1.05rem; margin-bottom: 0.25rem;">24/7 Emergency System Dispatch: +1 (800) 555-0194</strong>
+            <span>For active sprinkler leaks, accidental clean-agent discharge, fire pump faults, or system impairments requiring emergency fire-watch guidance.</span>
+          </div>
+
+          <article class="card">
+            <span class="card__meta">Regional Headquarters</span>
+            <h2>Columbus Engineering &amp; Service Center</h2>
+            <ul class="card__list">
+              <li><strong>Address:</strong> 420 Industrial Parkway, Suite 300, Columbus, OH 43215</li>
+              <li><strong>Office Line:</strong> +1 (614) 555-0148</li>
+              <li><strong>General Email:</strong> info@kalaimaniengineering.com</li>
+              <li><strong>Survey Scheduling:</strong> dispatch@aegisfiresafety.com</li>
+              <li><strong>Service Hours:</strong> Mon–Fri 07:30–18:00 EST (24/7 emergency callout)</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card__meta">Walk-Through Readiness</span>
+            <h3>What to Prepare for a Fire Safety Site Survey</h3>
+            <ul class="card__list">
+              <li>Floor plans or recent evacuation maps showing riser rooms and FACP locations</li>
+              <li>Prior-year NFPA 25, NFPA 72, and NFPA 10 inspection reports or open AHJ citations</li>
+              <li>Occupancy changes, racking height updates, or new hazardous material storage sheets</li>
+              <li>Mechanical room access keys and escort contact for restricted cleanrooms or electrical vaults</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="form-card">
+          <span class="eyebrow eyebrow--light">Client-Side Tool // Zero Server Transmission</span>
+          <h2 style="margin-top: 0;">Pre-Audit Scope Summary Builder</h2>
+          <p style="margin-top: 0; color: var(--slate-600); font-size: 0.94rem;">
+            Complete the facility details below to generate a structured, copyable/printable scope sheet locally in your browser.
+          </p>
+
+          <form id="scope-builder-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="facility-org">Facility / Organization Name *</label>
+                <input id="facility-org" name="facilityOrg" type="text" required aria-describedby="err-facility-org">
+                <span id="err-facility-org" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name">Primary Contact Name *</label>
+                <input id="contact-name" name="contactName" type="text" required aria-describedby="err-contact-name">
+                <span id="err-contact-name" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Business Email *</label>
+                <input id="contact-email" name="contactEmail" type="email" required aria-describedby="err-contact-email">
+                <span id="err-contact-email" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="facility-sector">Occupancy Sector *</label>
+                <select id="facility-sector" name="facilitySector" required aria-describedby="err-facility-sector">
+                  <option value="">Select sector...</option>
+                  <option value="Manufacturing & Warehousing">Manufacturing &amp; Warehousing</option>
+                  <option value="Data Center / Server Room">Data Center / Server Room</option>
+                  <option value="Healthcare / Laboratory">Healthcare / Laboratory</option>
+                  <option value="Commercial Office / Multi-Tenant">Commercial Office / Multi-Tenant</option>
+                  <option value="Hospitality / Commercial Kitchen">Hospitality / Commercial Kitchen</option>
+                </select>
+                <span id="err-facility-sector" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="facility-sqft">Approximate Floor Area (sq ft)</label>
+                <input id="facility-sqft" name="facilitySqft" type="text">
+              </div>
+
+              <div class="form-field form-field--full">
+                <span style="font-weight: 700; font-size: 0.9rem; color: var(--slate-800);">Systems &amp; Services Needed</span>
+                <div class="form-checkboxes">
+                  <label><input type="checkbox" name="systems" value="Fire Alarm & Detection (NFPA 72)"> Fire Alarm (NFPA 72)</label>
+                  <label><input type="checkbox" name="systems" value="Sprinklers & Risers (NFPA 13/25)"> Sprinklers (NFPA 13/25)</label>
+                  <label><input type="checkbox" name="systems" value="Clean-Agent Suppression"> Clean-Agent</label>
+                  <label><input type="checkbox" name="systems" value="Portable Extinguishers (NFPA 10)"> Extinguishers (NFPA 10)</label>
+                  <label><input type="checkbox" name="systems" value="Life-Safety Audit & Egress"> Life-Safety Audit</label>
+                </div>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="scope-notes">Site Constraints or Audit Deadlines</label>
+                <textarea id="scope-notes" name="scopeNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.15rem;">
+              <button class="btn btn--primary" type="submit">Generate Scope Summary</button>
+            </div>
+          </form>
+
+          <div id="scope-summary-output" class="scope-summary" hidden aria-live="polite">
+            <h3>Generated Pre-Audit Scope Summary</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--slate-700);">Ready to attach to an email or print for your internal facilities review.</p>
+            <pre id="scope-summary-text"></pre>
+            <div class="scope-summary__actions">
+              <button id="copy-scope-btn" class="btn btn--outline-dark btn--sm" type="button">Copy Summary</button>
+              <button id="print-scope-btn" class="btn btn--outline-dark btn--sm" type="button">Print Summary</button>
+              <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.svg" alt="Kalaimani Engineering Works" width="190" height="42">
+          <p style="margin-top: 0.85rem; font-size: 0.92rem;">Engineered fire detection, suppression, inspection, testing, and life-safety compliance services for commercial and industrial facilities.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; ITM</a></li>
+            <li><a href="solutions.html">Industry Solutions</a></li>
+            <li><a href="compliance.html">Compliance &amp; Checklist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About &amp; Credentials</a></li>
+            <li><a href="contact.html">Contact &amp; Scope Builder</a></li>
+            <li><a href="compliance.html#faq">Compliance FAQ</a></li>
+            <li><a href="services.html#itm-matrix">ITM Cadence Matrix</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Dispatch &amp; Office</h3>
+          <ul class="footer-links">
+            <li>420 Industrial Parkway, Suite 300</li>
+            <li>Columbus, OH 43215</li>
+            <li>Office: +1 (614) 555-0148</li>
+            <li>24/7 Dispatch: +1 (800) 555-0194</li>
+            <li>Email: info@kalaimaniengineering.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kalaimani Engineering Works. All rights reserved.</span>
+        <span>Static Informational Portal — Localhost Verified</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
